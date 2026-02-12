@@ -2,24 +2,24 @@ package refactor_examen;
 
 public class RefactorExamen {
 	
-    public static double calcularArea(double r) {
-        return 3.1416 * r * r;
+    public static double calcularArea(double radio) {
+        return 3.1416 * radio * radio;
     }
 
-    public static double longitud(double r, int x) {
-        return 2 * 3.1416 * r;
+    public static double longitud(double radio, int x) {
+        return 2 * 3.1416 * radio;
     }
 
-    public static double calcularVolumenEsfera(double r) {
-        return (4.0 / 3.0) * 3.14 * r * r * r;
+    public static double calcularVolumenEsfera(double radio) {
+        return (4.0 / 3.0) * 3.14 * radio * radio * radio;
     }
 
     public static void main(String[] args) {
-        double r = 5.0;
-        System.out.println("Radio: " + r);
-        System.out.println("Área: " + calcularArea(r));
-        System.out.println("Longitud: " + longitud(r, 0));
-        System.out.println("Semicircunferencia: " + (3.1416 * r));
-        System.out.println("Volumen de la esfera: " + calcularVolumenEsfera(r));
+        double radio = 5.0;
+        System.out.println("Radio: " + radio);
+        System.out.println("Área: " + calcularArea(radio));
+        System.out.println("Longitud: " + longitud(radio, 0));
+        System.out.println("Semicircunferencia: " + (3.1416 * radio));
+        System.out.println("Volumen de la esfera: " + calcularVolumenEsfera(radio));
     }
 }
